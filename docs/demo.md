@@ -43,7 +43,7 @@ Montrer rapidement le schéma mermaid du README (architecture).
 
 ## 4. Gestion documentaire (45 s)
 
-- Onglet **Ajouter un document** : uploader `data/demo/ribat_monastir_fr.txt`, puis cliquer sur **Ingérer** → statut `new`.
+- Onglet **Ajouter un document** : uploader `data/demo/ribat_monastir_fr.txt`, puis cliquer sur **Ingérer** → statut `new` (ou `unchanged` s'il a déjà été ingéré, par exemple par le client MCP ; pour montrer `updated`, ajouter une phrase au fichier puis le ré-uploader).
 - Cliquer à nouveau sur **Ingérer** → `unchanged` (même hash, aucun doublon).
 - Expliquer : si le fichier est modifié, le statut est `updated` : les anciens chunks sont supprimés puis remplacés.
 - Onglet **Recherche** : `مدرج الجم` avec le filtre **en** montre une recherche sans génération.
