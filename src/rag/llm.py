@@ -45,10 +45,9 @@ def build_llm(model: str, temperature: float = 0.0) -> ChatGoogleGenerativeAI:
 
 def message_text(msg) -> str:
     """Extrait le texte d'une réponse (le contenu peut être une liste de blocs)."""
-    text = getattr(msg, "text", None)
-    text = text() if callable(text) else text
+    text = getattr(msg, "text", None)  # propriété dans les versions récentes
     if isinstance(text, str) and text:
-        return text
+        return str(text)
     content = msg.content
     if isinstance(content, list):
         return "".join(b.get("text", "") if isinstance(b, dict) else str(b) for b in content)
