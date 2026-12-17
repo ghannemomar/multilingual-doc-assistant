@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.env
+data/processed/
+qdrant_storage/
+*.pyc
+.ipynb_checkpoints/

@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langchain-google-genai
+langgraph
+langchain-mcp-adapters
+mcp
+qdrant-client
+sentence-transformers
+pymupdf
+langdetect
+streamlit
+python-dotenv
+requests
+pandas
