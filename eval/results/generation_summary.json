@@ -1,0 +1,95 @@
+{
+  "n_evaluated": 60,
+  "n_requested": 60,
+  "retrieval_k": 5,
+  "setting": "filtre sur la langue du document visé, config e5base_norm (dense)",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "summary": {
+    "all": {
+      "faithfulness": 1.0,
+      "relevance": 0.8375,
+      "correct": 0.8333,
+      "has_citation": 0.75,
+      "cited_if_answered": 0.8824,
+      "citation_validity": 1.0,
+      "citation_precision": 0.9889,
+      "evidence_hit": 0.7,
+      "evidence_retrieved": 0.7833,
+      "language_ok": 0.9833,
+      "abstained": 0.15,
+      "n": 60
+    },
+    "question_ar": {
+      "faithfulness": 1.0,
+      "relevance": 0.8625,
+      "correct": 0.85,
+      "has_citation": 0.75,
+      "cited_if_answered": 0.8333,
+      "citation_validity": 1.0,
+      "citation_precision": 1.0,
+      "evidence_hit": 0.7,
+      "evidence_retrieved": 0.8,
+      "language_ok": 1.0,
+      "abstained": 0.1,
+      "n": 20
+    },
+    "question_fr": {
+      "faithfulness": 1.0,
+      "relevance": 0.8,
+      "correct": 0.8,
+      "has_citation": 0.75,
+      "cited_if_answered": 0.9375,
+      "citation_validity": 1.0,
+      "citation_precision": 1.0,
+      "evidence_hit": 0.7,
+      "evidence_retrieved": 0.75,
+      "language_ok": 1.0,
+      "abstained": 0.2,
+      "n": 20
+    },
+    "question_en": {
+      "faithfulness": 1.0,
+      "relevance": 0.85,
+      "correct": 0.85,
+      "has_citation": 0.75,
+      "cited_if_answered": 0.8824,
+      "citation_validity": 1.0,
+      "citation_precision": 0.9667,
+      "evidence_hit": 0.7,
+      "evidence_retrieved": 0.8,
+      "language_ok": 0.95,
+      "abstained": 0.15,
+      "n": 20
+    },
+    "monolingue": {
+      "faithfulness": 1.0,
+      "relevance": 0.9444,
+      "correct": 0.9444,
+      "has_citation": 0.9444,
+      "cited_if_answered": 1.0,
+      "citation_validity": 1.0,
+      "citation_precision": 0.9706,
+      "evidence_hit": 0.8889,
+      "evidence_retrieved": 0.9444,
+      "language_ok": 1.0,
+      "abstained": 0.0556,
+      "n": 18
+    },
+    "cross-lingue": {
+      "faithfulness": 1.0,
+      "relevance": 0.7917,
+      "correct": 0.7857,
+      "has_citation": 0.6667,
+      "cited_if_answered": 0.8235,
+      "citation_validity": 1.0,
+      "citation_precision": 1.0,
+      "evidence_hit": 0.619,
+      "evidence_retrieved": 0.7143,
+      "language_ok": 0.9762,
+      "abstained": 0.1905,
+      "n": 42
+    }
+  }
+}
