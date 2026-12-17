@@ -12,3 +12,6 @@ streamlit
 python-dotenv
 requests
 pandas
+rank-bm25
+matplotlib
+pytest
