@@ -12,13 +12,12 @@ from functools import lru_cache
 
 from qdrant_client import QdrantClient, models
 
-from src.config import QDRANT_PATH, collection_name
-
+from src.config import QDRANT_PATH, QDRANT_URL, collection_name
 
 @lru_cache(maxsize=1)
 def get_client() -> QdrantClient:
     """Client Qdrant unique pour tout le processus (fermé proprement à la sortie)."""
-    client = QdrantClient(path=QDRANT_PATH)
+    client = QdrantClient(url=QDRANT_URL) if QDRANT_URL else QdrantClient(path=QDRANT_PATH)
     atexit.register(client.close)
     return client
 
