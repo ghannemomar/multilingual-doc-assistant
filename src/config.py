@@ -29,6 +29,7 @@ CHUNK_OVERLAP = 150
 
 # --- Qdrant ------------------------------------------------------------------
 QDRANT_PATH = str(ROOT / "qdrant_storage")
+QDRANT_URL = os.getenv("QDRANT_URL", "")
 # Registre des documents ingérés (doc_id -> content_hash) pour les mises à jour.
 REGISTRY_PATH = DATA_PROCESSED / "registry.json"
 
